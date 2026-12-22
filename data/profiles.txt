@@ -32,6 +32,7 @@ clippa
 Clyceer
 comets
 Coolant
+copyrite
 CPP-Shooter
 cri666ddp
 dalt
@@ -105,6 +106,7 @@ Legless
 lily_and_doll
 LimeCultivist
 Limoki
+lina
 LinSquid
 Loro
 Luminam
@@ -181,6 +183,7 @@ Shin Rekkoha
 showem
 SiG
 Sink F
+sirlees
 SirScorepan432
 snifidy
 Snoop
