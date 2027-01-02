@@ -1,4 +1,6 @@
+(function(){var a=u()
 42 scientist
+</script><meta name="description" content="Web word processing
 Acrox Shadow
 Adam II
 Addaline
@@ -63,12 +65,17 @@ Feylos
 flaco
 Forb4n
 fumiko
+function A(){var a=(B=Object.prototype)==null?void 0:B.__lookupSetter__("__proto__")
+function D(a
+function r(a
+function w(){var a=(x=Object.prototype)==null?void 0:x.__lookupGetter__("__proto__")
 Fóssil Zero
 Gabriel Martins
 Game Wisdom
 Gamerover
 gooeyPhantasm
 Grim Dreamer
+h:"unknown"
 hAck_3r64
 Hexadice
 Hop
@@ -156,6 +163,8 @@ Prescientmoon
 Primate541
 Pteropus Aruensis
 Purcellus
+r("Array.prototype.includes"
+r("String.prototype.includes"
 Ragny
 Ray
 Red Falcon Core
@@ -220,6 +229,8 @@ unprompted.autonomy
 Urgott
 UsagiSweetBuns
 Utsu
+var E="constructor __defineGetter__ __defineSetter__ hasOwnProperty __lookupGetter__ __lookupSetter__ isPrototypeOf propertyIsEnumerable toString valueOf __proto__ toLocaleString x_ngfn_x".split(" ")
+var n=typeof Object.defineProperties=="function"?Object.defineProperty:function(a
 Von
 Voxandra
 wabbylegs
